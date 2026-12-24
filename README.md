@@ -1,44 +1,59 @@
-# Python'dan derin öğrenmeye
+Welcome to my learning laboratory! This repository is a structured documentation of my progress as an **AI and Data Engineering student**. I am following professional bootcamps to master Python, Data Science, and Machine Learning.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 
-Python, veri bilimi ve makine öğrenmesi çalışırken tuttuğum defterler. Depo ben öğrendikçe büyüyor.
 
-## Yol haritası
+## 📌 The Goal
 
-<!-- Yeni bölüm eklerken: aşağıdaki tabloda satırın adını [03 · NumPy](03-Numpy) gibi linke çevir, ⏳ yerine ✅ yaz. -->
+**Python's data-driven world**.
 
-| Bölüm | Konular | Durum |
-|---|---|---|
-| [01 · Python temelleri](01-Python-Temelleri) | Değişkenler, veri tipleri, koşullar, döngüler | ✅ |
-| [02 · Fonksiyonlar](02-Fonksiyonlar) | `map`, `filter`, `lambda`, kapsam, üreteçler, özyineleme | ✅ |
-| [03 · NumPy](03-Numpy) | Diziler ve dizi işlemleri | 🔄 |
-| 04 · Pandas | Tablolar, eksik veri, gruplama | ⏳ |
-| 05 · Veri görselleştirme | Matplotlib, Seaborn | ⏳ |
-| 06 · Makine öğrenmesi | scikit-learn, model seçimi, anomali tespiti | ⏳ |
-| 07 · Derin öğrenme | PyTorch, sinir ağları | ⏳ |
 
-✅ tamam · 🔄 devam ediyor · ⏳ sırada
 
-## Klasör yapısı
+* Mastering data manipulation and visualization.
+
+* Building and deploying machine learning models from scratch.
+
+* Developing a professional portfolio for future AI projects.
+
+
+
+## 📁 Repository Structure
 
 ```
 Python-DS-ML-Journey/
+│
+├── README.md
+├── LICENSE
+│
 ├── 01-Python-Temelleri/
-│   ├── Degiskenler/              not01
-│   ├── Veri_Tipleri/             not02 – not05
-│   └── Kontroller_ve_Donguler/   not06 – not07
-├── 02-Fonksiyonlar/              not08 – not11
-└── 03-Numpy/                     not12
+│   ├── Degiskenler/
+│   ├── Veri_Tipleri/
+│   └── Kontroller_ve_Donguler/
+│
+├── 02-Fonksiyonlar/
+│
+└── 03-Numpy/
 ```
 
-`.ipynb` dosyaları konu notu, `.py` dosyaları alıştırma. Not numaraları okuma sırasını gösteriyor.
+Following the "100 Days of Code" methodology, each day includes:
 
-## Bu bilgilerle ne yaptım?
+* **Interactive Notes:** Concepts explained within `.ipynb` (Jupyter) files.
 
-- [**Sıfırdan sinir ağı**](https://github.com/zehraaydogdu/neural-network-from-scratch): NumPy ile yazılmış, el yazısı rakam tanıyan ağ
-- [**81 ilin havası**](https://github.com/zehraaydogdu/turkey-air-quality): her sabah kendini güncelleyen hava kalitesi haritası
+* **Practical Exercises:** Code snippets to reinforce learning.
 
-Kod: [MIT](LICENSE).
+* **Projects:** End-of-day applications and real-world scenarios.
+
+
+
+## 🛠 Tech Stack
+
+* **Programming:** Python 3.12
+
+* **Libraries:** NumPy, Pandas, Matplotlib, Scikit-Learn
+
+* **Environment:** VS Code, Jupyter Notebook
+
+
+
+---
+
+*“Consistency over perfection.”*
